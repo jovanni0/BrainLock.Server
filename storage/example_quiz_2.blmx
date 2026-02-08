@@ -1,0 +1,53 @@
+<root>
+    <version>1</version>
+    <title>General Knowledge Quiz 2</title>
+    <description>Another general knowledge quiz</description>
+    <contribuitors>just me</contribuitors>
+
+    <questions>
+        <question>
+            <text>What is the chemical symbol for water?</text>
+            <answers>
+                <answer correct=true>H2O</answer>
+                <answer>CO2</answer>
+                <answer>O2</answer>
+            </answers>
+        </question>
+
+        <question>
+            <text>Which country hosted the 2016 Summer Olympics?</text>
+            <answers>
+                <answer correct=true>Brazil</answer>
+                <answer>China</answer>
+                <answer>UK</answer>
+            </answers>
+        </question>
+
+        <question>
+            <text>What is the tallest mountain in the world?</text>
+            <answers>
+                <answer correct=true>Mount Everest</answer>
+                <answer>K2</answer>
+                <answer>Kangchenjunga</answer>
+            </answers>
+        </question>
+
+        <question>
+            <text>Who painted the Mona Lisa?</text>
+            <answers>
+                <answer correct=true>Leonardo da Vinci</answer>
+                <answer>Michelangelo</answer>
+                <answer>Raphael</answer>
+            </answers>
+        </question>
+
+        <question>
+            <text>Which gas do plants absorb from the atmosphere?</text>
+            <answers>
+                <answer correct=true>Carbon dioxide</answer>
+                <answer>Oxygen</answer>
+                <answer>Nitrogen</answer>
+            </answers>
+        </question>
+    </questions>
+</root>

@@ -1,0 +1,58 @@
+<root>
+    <version>1</version>
+    <title>General Knowledge Quiz 1</title>
+    <description>A simple general knowledge quiz</description>
+    <contribuitors>just me</contribuitors>
+
+    <questions>
+        <question>
+            <topic>Geography1</topic>
+            <text>What is the capital of France?</text>
+            <answers>
+                <answer correct=true>Paris</answer>
+                <answer>London</answer>
+                <answer>Berlin</answer>
+            </answers>
+        </question>
+
+        <question>
+            <topic>Astronomy</topic>
+            <text>Which planet is known as the Red Planet?</text>
+            <answers>
+                <answer correct=true>Mars</answer>
+                <answer>Venus</answer>
+                <answer>Jupiter</answer>
+            </answers>
+        </question>
+
+        <question>
+            <topic>Culture?</topic>
+            <text>Who wrote _Romeo and Juliet_?</text>
+            <answers>
+                <answer correct=true>William Shakespeare</answer>
+                <answer>Charles Dickens</answer>
+                <answer>Mark Twain</answer>
+            </answers>
+        </question>
+
+        <question>
+            <topic>Geography2</topic>
+            <text>What is the largest ocean on Earth?</text>
+            <answers>
+                <answer correct=true>Pacific Ocean</answer>
+                <answer>Atlantic Ocean</answer>
+                <answer>Indian Ocean</answer>
+            </answers>
+        </question>
+
+        <question>
+            <topic>Geography3</topic>
+            <text>How many continents are there?</text>
+            <answers>
+                <answer correct=true>7</answer>
+                <answer>5</answer>
+                <answer>6</answer>
+            </answers>
+        </question>
+    </questions>
+</root>

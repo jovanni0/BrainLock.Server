@@ -1,0 +1,25 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.1.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "dev": "nodemon --config nodemon.json",
+    "deploy": "tsc && node ./dist/index.js"
+  },
+  "dependencies": {
+    "blmx-parser": "git+https://github.com/jovanni0/BrainLock.BLMX.git#v0.1.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "object-hash": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/object-hash": "^3.0.6",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2"
+  }
+}
